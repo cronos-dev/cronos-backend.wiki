@@ -1,3 +1,19 @@
+GET http://localhost:8080/cronos/item?restaurantId=1&type=BEVERAGE&type=MAIN&enabled=false
+
+GET http://localhost:8080/cronos/item/{id}
+
+POST http://localhost:8080/cronos/item
+```
+{
+	"name": "Tahu Sumedang",
+        "price": 10,50,
+	"restaurantId": 5,
+        "type": "MAIN,
+	"enabled": true,
+        "description": "Enak"
+}
+```
+
 GET http://localhost:8080/cronos/order/history?userId=1
 
 POST http://localhost:8080/cronos/order/add
@@ -26,8 +42,6 @@ POST http://localhost:8080/cronos/order/start
 }
 ```
 
-GET http://localhost:8080/cronos/item?restaurantId=1&type=BEVERAGE&type=MAIN&enabled=false
-
 POST http://localhost:8080/cronos/order/close
 ```
 {
@@ -38,3 +52,25 @@ POST http://localhost:8080/cronos/order/close
 
 
 GET http://localhost:8080/cronos/order/{id}
+
+GET http://localhost:8080/cronos/restaurant/{id}
+
+POST http://localhost:8080/cronos/restaurant
+```
+{
+	"name": "Bumbu Desa"
+}
+```
+
+GET http://localhost:8080/cronos/user/{id}
+
+POST http://localhost:8080/cronos/user
+```
+{
+	"firstName": "Michael",
+	"lastName": "Jordan",
+	"email": "anakdesa@yahoo.com",
+	"gender": "FEMALE",
+	"token": "",
+}
+```
