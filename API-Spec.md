@@ -1,6 +1,7 @@
 GET http://localhost:8080/cronos/order/history?userId=1
 
 POST http://localhost:8080/cronos/order/add
+```
 {
 	"orderId": 5,
 	"notes": "testNotes",
@@ -9,8 +10,10 @@ POST http://localhost:8080/cronos/order/add
                 "notes": "notes"
 	}]
 }
+```
 
 POST http://localhost:8080/cronos/order/start
+```
 {
 	"restaurantId": 1,
 	"tableId": 2,
@@ -21,11 +24,14 @@ POST http://localhost:8080/cronos/order/start
                 "notes": "notes"
 	}]
 }
+```
 
 GET http://localhost:8080/cronos/item?restaurantId=1&type=BEVERAGE&type=MAIN&enabled=false
 
 POST http://localhost:8080/cronos/order/close
+```
 {
 	"orderId": 5,
 	"token": "testToken"
 }
+```
