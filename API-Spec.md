@@ -35,3 +35,6 @@ POST http://localhost:8080/cronos/order/close
 	"token": "testToken"
 }
 ```
+
+
+GET http://localhost:8080/cronos/order/{id}
